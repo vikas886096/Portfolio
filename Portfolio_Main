@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIKAS KUMAR- Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .skill-icon {
+            width: 4rem;
+            height: 4rem;
+            margin-bottom: 1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: #e0f7fa;
+            color: #06b6d4;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .skill-icon img {
+            max-width: 60%;
+            max-height: 60%;
+        }
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 6px 10px -2px rgba(0, 0, 0, 0.15), 0 3px 7px -3px rgba(0, 0, 0, 0.07);
+        }
+        .project-link {
+            transition: color 0.3s ease;
+        }
+        .project-link:hover {
+            color: #0ea5e9;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-100 to-gray-50">
+    <header class="bg-gradient-to-r from-teal-500 to-cyan-500 text-white fixed w-full top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="logo text-xl font-bold">VIKAS KUMAR</div>
+            <ul class="flex space-x-6">
+                <li><a href="#about" class="hover:text-teal-100 transition duration-300">About</a></li>
+                <li><a href="#skills" class="hover:text-teal-100 transition duration-300">Skills</a></li>
+                <li><a href="#projects" class="hover:text-teal-100 transition duration-300">Projects</a></li>
+                <li><a href="#contact" class="hover:text-teal-100 transition duration-300">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pt-20 pb-10 container mx-auto px-4">
+        <section id="hero" class="bg-gradient-to-r from-teal-100 to-cyan-100 rounded-lg shadow-lg py-16 px-6 text-center">
+            <div class="hero-content">
+                <h1 class="text-3xl font-bold text-teal-700 mb-4">Hi, I'm Vikas Kumar</h1>
+                <p class="text-lg text-gray-700 mb-8">A passionate web developer with expertise in front-end and back-end technologies.</p>
+                <a href="#projects" class="button bg-teal-500 hover:bg-teal-600 text-white font-semibold py-3 px-6 rounded-full transition duration-300 ease-in-out shadow-md hover:shadow-lg">View My Work</a>
+            </div>
+        </section>
+
+        <section id="about" class="py-16 bg-white/50 rounded-lg backdrop-blur-md shadow-md">
+            <h2 class="text-3xl font-semibold text-gray-800 text-center mb-8">About Me</h2>
+            <p class="text-gray-700 text-lg leading-relaxed">
+                "Hello! I'm a web developer passionate about creating user-friendly digital experiences with HTML, CSS, JavaScript, React.js, and Node.js. I'm driven to turn ideas into elegant code and eager to contribute to innovative teams."
+            </p>
+        </section>
+
+        <section id="skills" class="py-16 bg-gradient-to-br from-white to-gray-50 rounded-lg shadow-md" style="background-image: url('skills-background.jpg'); background-size: cover; background-position: center; background-blend-mode: luminosity;">
+            <h2 class="text-3xl font-semibold text-gray-800 text-center mb-12">Skills</h2>
+            <div class="skills-list flex flex-wrap justify-center gap-8">
+                <div class="skill bg-white/80 backdrop-blur-md rounded-lg p-6 shadow-md transition-transform hover:scale-105">
+                    <div class="skill-icon">
+                         <img src="https://unpkg.com/simple-icons@v6/icons/html5.svg" alt="HTML5" />
+                    </div>
+                    <span class="text-gray-700 font-medium">HTML5</span>
+                </div>
+                <div class="skill bg-white/80 backdrop-blur-md rounded-lg p-6 shadow-md transition-transform hover:scale-105">
+                    <div class="skill-icon">
+                        <img src="https://unpkg.com/simple-icons@v6/icons/css3.svg" alt="CSS3" />
+                    </div>
+                    <span class="text-gray-700 font-medium">CSS3</span>
+                </div>
+                <div class="skill bg-white/80 backdrop-blur-md rounded-lg p-6 shadow-md transition-transform hover:scale-105">
+                    <div class="skill-icon">
+                        <img src="https://unpkg.com/simple-icons@v6/icons/javascript.svg" alt="JavaScript" />
+                    </div>
+                    <span class="text-gray-700 font-medium">JavaScript</span>
+                </div>
+                <div class="skill bg-white/80 backdrop-blur-md rounded-lg p-6 shadow-md transition-transform hover:scale-105">
+                    <div class="skill-icon">
+                        <img src="https://unpkg.com/simple-icons@v6/icons/react.svg" alt="React" />
+                    </div>
+                    <span class="text-gray-700 font-medium">React</span>
+                </div>
+                 <div class="skill bg-white/80 backdrop-blur-md rounded-lg p-6 shadow-md transition-transform hover:scale-105">
+                    <div class="skill-icon">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmtmW4d_nCkIZK5RDOYQK-1A4kQkaUhk4oew&s" alt="Node.js" />
+                    </div>
+                    <span class="text-gray-700 font-medium">Node.js</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-16">
+            <h2 class="text-3xl font-semibold text-gray-800 text-center mb-12">Projects</h2>
+            <div class="projects-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            </div>
+        </section>
+
+        <section id="contact" class="py-16 bg-gradient-to-r from-teal-100 to-cyan-100 rounded-lg shadow-md">
+            <h2 class="text-3xl font-semibold text-teal-700 text-center mb-12">Contact Me</h2>
+            <p class="text-gray-700 text-lg text-center mb-8">I'm always open to new opportunities and collaborations. Feel free to reach out!</p>
+            <form id="contact-form" class="max-w-md mx-auto bg-white/50 rounded-lg backdrop-blur-md p-6 shadow-md">
+                <div class="mb-6">
+                    <label for="name" class="block text-gray-700 text-sm font-bold mb-2">Name:</label>
+                    <input type="text" id="name" name="name" required class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+                </div>
+                <div class="mb-6">
+                    <label for="email" class="block text-gray-700 text-sm font-bold mb-2">Email:</label>
+                    <input type="email" id="email" name="email" required class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-gray-700 text-sm font-bold mb-2">Message:</label>
+                    <textarea id="message" name="message" rows="5" required class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"></textarea>
+                </div>
+                <button type="submit" class="bg-teal-500 hover:bg-teal-600 text-white font-semibold py-3 px-6 rounded-full transition duration-300 ease-in-out focus:outline-none focus:shadow-outline shadow-md hover:shadow-lg">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-4 text-center">
+        &copy; 2025 [Vikas Kumar]. All rights reserved.
+    </footer>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const projectsGrid = document.querySelector('.projects-grid');
+        const projectsData = [
+            {
+                name: 'School Management System',
+                description: 'Developed a comprehensive school management system with features for managing students, teachers, courses, and grades.',
+                image: 'https://leadschool.in/wp-content/uploads/2023/02/Which-is-the-best-all-in-one-school-management-system-in-India.png',
+                liveLink: 'http://127.0.0.1:5500/school.html'
+            },
+            {
+                name: 'Ixigo - Travel App',
+                description: 'Created a travel application (like Ixigo) with features for searching flights, hotels, and booking tickets.  Implemented user authentication and payment integration.',
+                image: 'https://mir-s3-cdn-cf.behance.net/project_modules/1400/94f2f082886779.5d2ba80ec0b3c.png',
+                liveLink: 'http://127.0.0.1:5500/ixigo.html'
+            },
+             {
+                name: 'FIND YOUR BUS IN DELHI',
+                description: 'A prototype real-time bus information system for Delhi. Allows users to search buses, view locations on a map, and see arrival times.',
+                image: 'https://pbs.twimg.com/media/FbVwC6uWIAMTQwh.jpg:large',
+                liveLink: 'http://127.0.0.1:5500/dtc.html'
+            },
+            {
+                name: 'Registration Form',
+                description: 'Designed and implemented a dynamic registration form with client-side validation and data submission to a backend server.',
+                image: 'https://t4.ftcdn.net/jpg/05/98/79/31/360_F_598793121_ZJwUp1XCfV4jd1r4QYjOeTylEH5OaDVa.jpg',
+                liveLink: 'http://127.0.0.1:5500/Registrationform.html'
+            },
+        ];
+
+        projectsData.forEach(project => {
+            const projectCard = document.createElement('div');
+            projectCard.classList.add('project-card', 'rounded-lg', 'bg-white', 'shadow-md', 'overflow-hidden', 'transition-shadow');
+
+            const image = document.createElement('img');
+            image.src = project.image;
+            image.alt = project.name;
+            image.classList.add('w-full', 'h-auto');
+
+            const info = document.createElement('div');
+            info.classList.add('project-info', 'p-6');
+
+            const title = document.createElement('h3');
+            title.textContent = project.name;
+            title.classList.add('text-xl', 'font-semibold', 'text-gray-800', 'mb-4');
+
+            const description = document.createElement('p');
+            description.textContent = project.description;
+            description.classList.add('text-gray-700', 'mb-4');
+
+            const links = document.createElement('div');
+            links.classList.add('project-links', 'flex', 'space-x-4');
+
+            if (project.liveLink) {
+                const liveLink = document.createElement('a');
+                liveLink.href = project.liveLink;
+                liveLink.textContent = 'Live Demo';
+                liveLink.classList.add('project-link', 'bg-teal-500', 'hover:bg-teal-600', 'text-white', 'font-semibold', 'py-2', 'px-4', 'rounded-full', 'transition', 'duration-300', 'inline-block', 'shadow-md', 'hover:shadow-lg');
+                links.appendChild(liveLink);
+            }
+
+            if (project.githubLink) {
+                const githubLink = document.createElement('a');
+                githubLink.href = project.githubLink;
+                githubLink.textContent = 'GitHub';
+                githubLink.target = '_blank';
+                githubLink.rel = 'noopener noreferrer';
+                githubLink.classList.add('project-link', 'bg-gray-400', 'hover:bg-gray-500', 'text-white', 'font-semibold', 'py-2', 'px-4', 'rounded-full', 'transition', 'duration-300', 'inline-block', 'shadow-md', 'hover:shadow-lg');
+                links.appendChild(githubLink);
+            }
+
+            info.appendChild(title);
+            info.appendChild(description);
+            info.appendChild(links);
+
+            projectCard.appendChild(image);
+            projectCard.appendChild(info);
+
+            projectsGrid.appendChild(projectCard);
+        });
+
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(event) {
+                event.preventDefault();
+                // In a real application, you would send the form data to a server here.
+                alert('Form submitted successfully! (This is a placeholder message)');
+                contactForm.reset(); // Clear the form after submission
+            });
+        }
+    });
+    </script>
+</body>
+</html>
